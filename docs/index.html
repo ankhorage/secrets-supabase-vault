@@ -116,8 +116,8 @@
       <aside class="sidebar">
         <p class="muted">Generated with Paradox</p>
         <h1>SUPABASE-VAULT</h1>
-        <p>Implements server-side secret storage and infrastructure lifecycle integration for Supabase Vault.</p>
-        <p>Allow consumers to use Supabase Vault through portable secret-store and infrastructure boundaries without coupling their core logic to Supabase SQL operations.</p>
+        <p>Implements server-side secret storage for Supabase Vault.</p>
+        <p>Allow consumers to use Supabase Vault through the portable secret-store boundary without coupling their core logic to Supabase SQL operations.</p>
         <input id="search" class="search" type="search" placeholder="Search current view" />
         <nav aria-label="Documentation sections">
           <ul class="nav-list">
@@ -136,36 +136,6 @@
     <button class="nav-button" type="button" data-target="src/createBunSupabaseVaultSqlClient.ts">
       src/createBunSupabaseVaultSqlClient.ts
       <small>4 functions</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts">
-      src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts
-      <small>6 functions</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts">
-      src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts
-      <small>1 function</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts">
-      src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts
-      <small>5 functions</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts">
-      src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts
-      <small>1 function</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts">
-      src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts
-      <small>1 function</small>
-    </button>
-  </li><li>
-    <button class="nav-button" type="button" data-target="src/features/secret-store-infrastructure/composition/createInfraAdapter.ts">
-      src/features/secret-store-infrastructure/composition/createInfraAdapter.ts
-      <small>3 functions</small>
     </button>
   </li><li>
     <button class="nav-button" type="button" data-target="src/vaultMetadata.ts">
@@ -187,9 +157,9 @@
     <section class="panel">
       <h2>Package overview</h2>
       <div class="summary">
-        <div><strong>13</strong><span class="muted">public exports</span></div>
+        <div><strong>11</strong><span class="muted">public exports</span></div>
         <div><strong>0</strong><span class="muted">components</span></div>
-        <div><strong>14</strong><span class="muted">modules</span></div>
+        <div><strong>7</strong><span class="muted">modules</span></div>
         <div><strong>1</strong><span class="muted">entrypoints</span></div>
       </div>
       <h3>Entrypoints</h3>
@@ -214,51 +184,16 @@
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/types.ts</code>, <code>src/vaultOperations.ts</code></p>
     <p><strong>Exports:</strong> <code>createSupabaseVaultAdapter</code></p>
-  </article><article class="item" data-search="src/constants/infra.ts infraAdapterDescriptor">
-    <h3>src/constants/infra.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>infraAdapterDescriptor</code></p>
   </article><article class="item" data-search="src/createBunSupabaseVaultSqlClient.ts src/types.ts createBunSupabaseVaultSqlClient">
     <h3>src/createBunSupabaseVaultSqlClient.ts</h3>
     <p class="muted">Referenced module</p>
     <p><strong>Dependencies:</strong> <code>src/types.ts</code></p>
     <p><strong>Exports:</strong> <code>createBunSupabaseVaultSqlClient</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts src/migrations.ts src/types.ts destroySupabaseVaultAsync">
-    <h3>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/migrations.ts</code>, <code>src/types.ts</code></p>
-    <p><strong>Exports:</strong> <code>destroySupabaseVaultAsync</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts getSupabaseVaultStatusAsync">
-    <h3>src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts</code></p>
-    <p><strong>Exports:</strong> <code>getSupabaseVaultStatusAsync</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts src/migrations.ts inspectSupabaseVaultAsync SupabaseVaultInfrastructureObservation">
-    <h3>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/migrations.ts</code></p>
-    <p><strong>Exports:</strong> <code>inspectSupabaseVaultAsync</code>, <code>SupabaseVaultInfrastructureObservation</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts planSupabaseVaultAsync">
-    <h3>src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts</code></p>
-    <p><strong>Exports:</strong> <code>planSupabaseVaultAsync</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts reconcileSupabaseVaultAsync">
-    <h3>src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts</code></p>
-    <p><strong>Exports:</strong> <code>reconcileSupabaseVaultAsync</code></p>
-  </article><article class="item" data-search="src/features/secret-store-infrastructure/composition/createInfraAdapter.ts src/constants/infra.ts src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts src/types.ts createInfraAdapter">
-    <h3>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts</h3>
-    <p class="muted">Referenced module</p>
-    <p><strong>Dependencies:</strong> <code>src/constants/infra.ts</code>, <code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts</code>, <code>src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts</code>, <code>src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts</code>, <code>src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts</code>, <code>src/types.ts</code></p>
-    <p><strong>Exports:</strong> <code>createInfraAdapter</code></p>
-  </article><article class="item" data-search="src/index.ts createBunSupabaseVaultSqlClient createInfraAdapter createSupabaseVaultAdapter infraAdapterDescriptor SUPABASE_VAULT_METADATA_TABLE SUPABASE_VAULT_MIGRATION_SQL SUPABASE_VAULT_SCHEMA SUPABASE_VAULT_SECRET_STORE_PROVIDER SupabaseVaultAdapter SupabaseVaultAdapterOptions SupabaseVaultQueryResult SupabaseVaultSqlClient SupabaseVaultSqlExecutor">
+  </article><article class="item" data-search="src/index.ts createBunSupabaseVaultSqlClient createSupabaseVaultAdapter SUPABASE_VAULT_METADATA_TABLE SUPABASE_VAULT_MIGRATION_SQL SUPABASE_VAULT_SCHEMA SUPABASE_VAULT_SECRET_STORE_PROVIDER SupabaseVaultAdapter SupabaseVaultAdapterOptions SupabaseVaultQueryResult SupabaseVaultSqlClient SupabaseVaultSqlExecutor">
     <h3>src/index.ts</h3>
     <p class="muted">Configured entrypoint</p>
     <p><strong>Dependencies:</strong> <span class="empty">None</span></p>
-    <p><strong>Exports:</strong> <code>createBunSupabaseVaultSqlClient</code>, <code>createInfraAdapter</code>, <code>createSupabaseVaultAdapter</code>, <code>infraAdapterDescriptor</code>, <code>SUPABASE_VAULT_METADATA_TABLE</code>, <code>SUPABASE_VAULT_MIGRATION_SQL</code>, <code>SUPABASE_VAULT_SCHEMA</code>, <code>SUPABASE_VAULT_SECRET_STORE_PROVIDER</code>, <code>SupabaseVaultAdapter</code>, <code>SupabaseVaultAdapterOptions</code>, <code>SupabaseVaultQueryResult</code>, <code>SupabaseVaultSqlClient</code>, <code>SupabaseVaultSqlExecutor</code></p>
+    <p><strong>Exports:</strong> <code>createBunSupabaseVaultSqlClient</code>, <code>createSupabaseVaultAdapter</code>, <code>SUPABASE_VAULT_METADATA_TABLE</code>, <code>SUPABASE_VAULT_MIGRATION_SQL</code>, <code>SUPABASE_VAULT_SCHEMA</code>, <code>SUPABASE_VAULT_SECRET_STORE_PROVIDER</code>, <code>SupabaseVaultAdapter</code>, <code>SupabaseVaultAdapterOptions</code>, <code>SupabaseVaultQueryResult</code>, <code>SupabaseVaultSqlClient</code>, <code>SupabaseVaultSqlExecutor</code></p>
   </article><article class="item" data-search="src/migrations.ts SUPABASE_VAULT_METADATA_TABLE SUPABASE_VAULT_MIGRATION_SQL SUPABASE_VAULT_SCHEMA">
     <h3>src/migrations.ts</h3>
     <p class="muted">Referenced module</p>
@@ -314,20 +249,6 @@
   </article>
             </section>
             <section>
-              <h3>src/constants/infra.ts</h3>
-              <article class="item" id="symbol-infraadapterdescriptor" data-search="infraAdapterDescriptor  value src/constants/infra.ts ">
-    <h4>infraAdapterDescriptor</h4>
-    
-    <p class="muted">value • <code>src/constants/infra.ts:5:14</code></p>
-    
-    
-    <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
-    <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
-    
-    
-  </article>
-            </section>
-            <section>
               <h3>src/createBunSupabaseVaultSqlClient.ts</h3>
               <article class="item" id="symbol-createbunsupabasevaultsqlclient" data-search="createBunSupabaseVaultSqlClient  function src/createBunSupabaseVaultSqlClient.ts Create a Bun server-side PostgreSQL client for trusted Supabase Vault adapter composition. SupabaseVaultSqlClient (databaseUrl: string) =&gt; SupabaseVaultSqlClient">
     <h4>createBunSupabaseVaultSqlClient</h4>
@@ -352,39 +273,6 @@
                 </tbody>
               </table>
         <p><strong>Returns:</strong> <code>SupabaseVaultSqlClient</code></p>
-      </div>
-    
-  </article>
-            </section>
-            <section>
-              <h3>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts</h3>
-              <article class="item" id="symbol-createinfraadapter" data-search="createInfraAdapter  function src/features/secret-store-infrastructure/composition/createInfraAdapter.ts Create the canonical Supabase Vault Infra service adapter.&#10;&#10;The selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.&#10;Infra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL&#10;client remains necessary only for explicitly confirmed destructive namespace deletion. SupabaseVaultAdapterOptions (options?: SupabaseVaultAdapterOptions) =&gt; InfraServiceAdapter">
-    <h4>createInfraAdapter</h4>
-    
-    <p class="muted">function • <code>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts:19:1</code></p>
-    <p>Create the canonical Supabase Vault Infra service adapter.
-
-The selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.
-Infra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL
-client remains necessary only for explicitly confirmed destructive namespace deletion.</p>
-    
-    <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
-    <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">SupabaseVaultAdapterOptions</li></ul></div>
-    <div>
-        <h5>Signature</h5>
-        <pre>(options?: SupabaseVaultAdapterOptions) =&gt; InfraServiceAdapter</pre>
-        <table>
-                <thead><tr><th>Parameter</th><th>Type</th><th>Required</th><th>Description</th></tr></thead>
-                <tbody>
-                  <tr>
-                        <td><code>options</code></td>
-                        <td><code>SupabaseVaultAdapterOptions</code></td>
-                        <td>no</td>
-                        <td></td>
-                      </tr>
-                </tbody>
-              </table>
-        <p><strong>Returns:</strong> <code>InfraServiceAdapter</code></p>
       </div>
     
   </article>
@@ -555,35 +443,9 @@ client remains necessary only for explicitly confirmed destructive namespace del
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_adapter_ts
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_vaultOperations_ts
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_constants_infra_ts
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_createBunSupabaseVaultSqlClient_ts
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_constants_infra_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_types_ts
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_migrations_ts
@@ -608,35 +470,9 @@ client remains necessary only for explicitly confirmed destructive namespace del
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_adapter_ts
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_vaultOperations_ts
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_constants_infra_ts
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_createBunSupabaseVaultSqlClient_ts
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
-  package__ankhorage_secrets_supabase_vault -.-&gt; module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_constants_infra_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_types_ts
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   package__ankhorage_secrets_supabase_vault -.-&gt; module_src_migrations_ts
@@ -657,14 +493,7 @@ client remains necessary only for explicitly confirmed destructive namespace del
     <p class="muted"><code>diagrams/module-relationships.mmd</code></p>
     <div class="mermaid">graph LR
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   module_src_types_ts[&quot;src/types.ts&quot;]
@@ -673,18 +502,6 @@ client remains necessary only for explicitly confirmed destructive namespace del
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_vaultOperations_ts
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_constants_infra_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_types_ts
   module_src_vaultMetadata_ts --&gt; module_src_migrations_ts
   module_src_vaultMetadata_ts --&gt; module_src_types_ts
   module_src_vaultOperations_ts --&gt; module_src_types_ts
@@ -694,14 +511,7 @@ client remains necessary only for explicitly confirmed destructive namespace del
       <summary>View Mermaid source</summary>
       <pre>graph LR
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   module_src_types_ts[&quot;src/types.ts&quot;]
@@ -710,18 +520,6 @@ client remains necessary only for explicitly confirmed destructive namespace del
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_vaultOperations_ts
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts --&gt; module_src_types_ts
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts --&gt; module_src_migrations_ts
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts --&gt; module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_constants_infra_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; module_src_types_ts
   module_src_vaultMetadata_ts --&gt; module_src_migrations_ts
   module_src_vaultMetadata_ts --&gt; module_src_types_ts
   module_src_vaultOperations_ts --&gt; module_src_types_ts
@@ -733,14 +531,7 @@ client remains necessary only for explicitly confirmed destructive namespace del
     <p class="muted"><code>diagrams/export-graph.mmd</code></p>
     <div class="mermaid">graph LR
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   module_src_types_ts[&quot;src/types.ts&quot;]
@@ -749,14 +540,9 @@ client remains necessary only for explicitly confirmed destructive namespace del
   export_createBunSupabaseVaultSqlClient[&quot;createBunSupabaseVaultSqlClient&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; export_createBunSupabaseVaultSqlClient
   export_createBunSupabaseVaultSqlClient -.-&gt; export_SupabaseVaultSqlClient
-  export_createInfraAdapter[&quot;createInfraAdapter&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; export_createInfraAdapter
-  export_createInfraAdapter -.-&gt; export_SupabaseVaultAdapterOptions
   export_createSupabaseVaultAdapter[&quot;createSupabaseVaultAdapter&quot;]
   module_src_adapter_ts --&gt; export_createSupabaseVaultAdapter
   export_createSupabaseVaultAdapter -.-&gt; export_SupabaseVaultAdapterOptions
-  export_infraAdapterDescriptor[&quot;infraAdapterDescriptor&quot;]
-  module_src_constants_infra_ts --&gt; export_infraAdapterDescriptor
   export_SUPABASE_VAULT_METADATA_TABLE[&quot;SUPABASE_VAULT_METADATA_TABLE&quot;]
   module_src_migrations_ts --&gt; export_SUPABASE_VAULT_METADATA_TABLE
   export_SUPABASE_VAULT_MIGRATION_SQL[&quot;SUPABASE_VAULT_MIGRATION_SQL&quot;]
@@ -784,14 +570,7 @@ client remains necessary only for explicitly confirmed destructive namespace del
       <summary>View Mermaid source</summary>
       <pre>graph LR
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  module_src_constants_infra_ts[&quot;src/constants/infra.ts&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts[&quot;src/createBunSupabaseVaultSqlClient.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_destroySupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_getSupabaseVaultStatusAsync_ts[&quot;src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_inspectSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_planSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_application_reconcileSupabaseVaultAsync_ts[&quot;src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts[&quot;src/features/secret-store-infrastructure/composition/createInfraAdapter.ts&quot;]
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_migrations_ts[&quot;src/migrations.ts&quot;]
   module_src_types_ts[&quot;src/types.ts&quot;]
@@ -800,14 +579,9 @@ client remains necessary only for explicitly confirmed destructive namespace del
   export_createBunSupabaseVaultSqlClient[&quot;createBunSupabaseVaultSqlClient&quot;]
   module_src_createBunSupabaseVaultSqlClient_ts --&gt; export_createBunSupabaseVaultSqlClient
   export_createBunSupabaseVaultSqlClient -.-&gt; export_SupabaseVaultSqlClient
-  export_createInfraAdapter[&quot;createInfraAdapter&quot;]
-  module_src_features_secret_store_infrastructure_composition_createInfraAdapter_ts --&gt; export_createInfraAdapter
-  export_createInfraAdapter -.-&gt; export_SupabaseVaultAdapterOptions
   export_createSupabaseVaultAdapter[&quot;createSupabaseVaultAdapter&quot;]
   module_src_adapter_ts --&gt; export_createSupabaseVaultAdapter
   export_createSupabaseVaultAdapter -.-&gt; export_SupabaseVaultAdapterOptions
-  export_infraAdapterDescriptor[&quot;infraAdapterDescriptor&quot;]
-  module_src_constants_infra_ts --&gt; export_infraAdapterDescriptor
   export_SUPABASE_VAULT_METADATA_TABLE[&quot;SUPABASE_VAULT_METADATA_TABLE&quot;]
   module_src_migrations_ts --&gt; export_SUPABASE_VAULT_METADATA_TABLE
   export_SUPABASE_VAULT_MIGRATION_SQL[&quot;SUPABASE_VAULT_MIGRATION_SQL&quot;]
@@ -848,24 +622,6 @@ client remains necessary only for explicitly confirmed destructive namespace del
   participant participant_requireDatabaseUrl as requireDatabaseUrl
   participant_createBunSupabaseVaultSqlClient-&gt;&gt;participant_requireDatabaseUrl: requireDatabaseUrl()
   participant_requireDatabaseUrl--&gt;&gt;participant_createBunSupabaseVaultSqlClient: return
-</pre>
-    </details>
-  </article><article class="item" data-search="createInfraAdapter sequence diagrams/sequences/create-infra-adapter.mmd">
-    <h3>createInfraAdapter sequence</h3>
-    <p class="muted"><code>diagrams/sequences/create-infra-adapter.mmd</code></p>
-    <div class="mermaid">sequenceDiagram
-  participant participant_createInfraAdapter as createInfraAdapter
-  participant participant_createUnavailableSqlClient as createUnavailableSqlClient
-  participant_createInfraAdapter-&gt;&gt;participant_createUnavailableSqlClient: createUnavailableSqlClient()
-  participant_createUnavailableSqlClient--&gt;&gt;participant_createInfraAdapter: return
-</div>
-    <details>
-      <summary>View Mermaid source</summary>
-      <pre>sequenceDiagram
-  participant participant_createInfraAdapter as createInfraAdapter
-  participant participant_createUnavailableSqlClient as createUnavailableSqlClient
-  participant_createInfraAdapter-&gt;&gt;participant_createUnavailableSqlClient: createUnavailableSqlClient()
-  participant_createUnavailableSqlClient--&gt;&gt;participant_createInfraAdapter: return
 </pre>
     </details>
   </article><article class="item" data-search="createSupabaseVaultAdapter sequence diagrams/sequences/create-supabase-vault-adapter.mmd">
@@ -922,108 +678,6 @@ client remains necessary only for explicitly confirmed destructive namespace del
     <h3>isRecord</h3>
     <p class="muted"><code>src/createBunSupabaseVaultSqlClient.ts:43:1</code></p>
     <p>Recognize a row object returned by Bun&#39;s PostgreSQL adapter.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-application-destroysupabasevaultasync-ts" class="view" data-view="src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts</h2>
-      <article class="item" data-search="destroySupabaseVaultAsync src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Delete only the confirmed project and environment namespace from the shared Vault schema.">
-    <h3>destroySupabaseVaultAsync</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:13:1</code></p>
-    <p>Delete only the confirmed project and environment namespace from the shared Vault schema.</p>
-</article><article class="item" data-search="isOwnedByContext src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Match only resources whose complete identity belongs to this adapter execution.">
-    <h3>isOwnedByContext</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:52:1</code></p>
-    <p>Match only resources whose complete identity belongs to this adapter execution.</p>
-</article><article class="item" data-search="isConfirmed src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Verify exact project and environment confirmation before destructive work.">
-    <h3>isConfirmed</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:61:1</code></p>
-    <p>Verify exact project and environment confirmation before destructive work.</p>
-</article><article class="item" data-search="resourceKey src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Serialize the complete identity used for destructive authorization.">
-    <h3>resourceKey</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:71:1</code></p>
-    <p>Serialize the complete identity used for destructive authorization.</p>
-</article><article class="item" data-search="unconfirmed src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Reject an unconfirmed destructive request.">
-    <h3>unconfirmed</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:76:1</code></p>
-    <p>Reject an unconfirmed destructive request.</p>
-</article><article class="item" data-search="destroyFailure src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts Translate destructive SQL failures without exposing query data.">
-    <h3>destroyFailure</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts:90:1</code></p>
-    <p>Translate destructive SQL failures without exposing query data.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-application-getsupabasevaultstatusasync-ts" class="view" data-view="src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts</h2>
-      <article class="item" data-search="getSupabaseVaultStatusAsync src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts Report the persisted Vault ownership state without requiring host access to managed PostgreSQL.">
-    <h3>getSupabaseVaultStatusAsync</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts:10:1</code></p>
-    <p>Report the persisted Vault ownership state without requiring host access to managed PostgreSQL.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-application-inspectsupabasevaultasync-ts" class="view" data-view="src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts</h2>
-      <article class="item" data-search="inspectSupabaseVaultAsync src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts Inspect the portable Vault lifecycle state without requiring the managed database to exist.">
-    <h3>inspectSupabaseVaultAsync</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts:15:1</code></p>
-    <p>Inspect the portable Vault lifecycle state without requiring the managed database to exist.</p>
-</article><article class="item" data-search="createOwner src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts Create stable ownership for one persistent project and environment secret namespace.">
-    <h3>createOwner</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts:38:1</code></p>
-    <p>Create stable ownership for one persistent project and environment secret namespace.</p>
-</article><article class="item" data-search="hasSameIdentity src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts Compare the complete persisted ownership identity without reading provider state.">
-    <h3>hasSameIdentity</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts:61:1</code></p>
-    <p>Compare the complete persisted ownership identity without reading provider state.</p>
-</article><article class="item" data-search="invalidSelection src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts Reject lifecycle calls when the canonical SecretStore provider is not selected.">
-    <h3>invalidSelection</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts:74:1</code></p>
-    <p>Reject lifecycle calls when the canonical SecretStore provider is not selected.</p>
-</article><article class="item" data-search="invalidDatabase src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts Reject Vault lifecycle composition without the Supabase database capability it extends.">
-    <h3>invalidDatabase</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts:88:1</code></p>
-    <p>Reject Vault lifecycle composition without the Supabase database capability it extends.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-application-plansupabasevaultasync-ts" class="view" data-view="src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts</h2>
-      <article class="item" data-search="planSupabaseVaultAsync src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts Plan the portable Vault ownership lifecycle without requiring live database access.">
-    <h3>planSupabaseVaultAsync</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts:10:1</code></p>
-    <p>Plan the portable Vault ownership lifecycle without requiring live database access.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-application-reconcilesupabasevaultasync-ts" class="view" data-view="src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts</h2>
-      <article class="item" data-search="reconcileSupabaseVaultAsync src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts Record Vault ownership after the selected Supabase database lifecycle applied its migration.">
-    <h3>reconcileSupabaseVaultAsync</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts:10:1</code></p>
-    <p>Record Vault ownership after the selected Supabase database lifecycle applied its migration.</p>
-</article>
-    </section>
-  </section><section id="view-src-features-secret-store-infrastructure-composition-createinfraadapter-ts" class="view" data-view="src/features/secret-store-infrastructure/composition/createInfraAdapter.ts" hidden>
-    <section class="panel">
-      <h2>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts</h2>
-      <article class="item" data-search="createInfraAdapter src/features/secret-store-infrastructure/composition/createInfraAdapter.ts Create the canonical Supabase Vault Infra service adapter.&#10;&#10;The selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.&#10;Infra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL&#10;client remains necessary only for explicitly confirmed destructive namespace deletion.">
-    <h3>createInfraAdapter</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts:19:1</code></p>
-    <p>Create the canonical Supabase Vault Infra service adapter.
-
-The selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.
-Infra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL
-client remains necessary only for explicitly confirmed destructive namespace deletion.</p>
-</article><article class="item" data-search="createUnavailableSqlClient src/features/secret-store-infrastructure/composition/createInfraAdapter.ts Fail closed when destructive namespace deletion is requested without trusted SQL access.">
-    <h3>createUnavailableSqlClient</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts:37:1</code></p>
-    <p>Fail closed when destructive namespace deletion is requested without trusted SQL access.</p>
-</article><article class="item" data-search="unavailable src/features/secret-store-infrastructure/composition/createInfraAdapter.ts ">
-    <h3>unavailable</h3>
-    <p class="muted"><code>src/features/secret-store-infrastructure/composition/createInfraAdapter.ts:38:9</code></p>
-    <p class="empty">No description available.</p>
 </article>
     </section>
   </section><section id="view-src-vaultmetadata-ts" class="view" data-view="src/vaultMetadata.ts" hidden>

@@ -1,8 +1,8 @@
 {
   "packageName": "SUPABASE-VAULT",
   "packageId": "@ankhorage/secrets-supabase-vault",
-  "description": "Implements server-side secret storage and infrastructure lifecycle integration for Supabase Vault.",
-  "purpose": "Allow consumers to use Supabase Vault through portable secret-store and infrastructure boundaries without coupling their core logic to Supabase SQL operations.",
+  "description": "Implements server-side secret storage for Supabase Vault.",
+  "purpose": "Allow consumers to use Supabase Vault through the portable secret-store boundary without coupling their core logic to Supabase SQL operations.",
   "productDocumentation": null,
   "collaborators": true,
   "donation": {
@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.1.2",
+      "value": "v2.0.0",
       "color": "cb3837"
     },
     {
@@ -96,14 +96,6 @@
       ]
     },
     {
-      "path": "src/constants/infra.ts",
-      "isEntrypoint": false,
-      "dependencies": [],
-      "exports": [
-        "infraAdapterDescriptor"
-      ]
-    },
-    {
       "path": "src/createBunSupabaseVaultSqlClient.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -114,81 +106,12 @@
       ]
     },
     {
-      "path": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/migrations.ts",
-        "src/types.ts"
-      ],
-      "exports": [
-        "destroySupabaseVaultAsync"
-      ]
-    },
-    {
-      "path": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      ],
-      "exports": [
-        "getSupabaseVaultStatusAsync"
-      ]
-    },
-    {
-      "path": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/migrations.ts"
-      ],
-      "exports": [
-        "inspectSupabaseVaultAsync",
-        "SupabaseVaultInfrastructureObservation"
-      ]
-    },
-    {
-      "path": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      ],
-      "exports": [
-        "planSupabaseVaultAsync"
-      ]
-    },
-    {
-      "path": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      ],
-      "exports": [
-        "reconcileSupabaseVaultAsync"
-      ]
-    },
-    {
-      "path": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-      "isEntrypoint": false,
-      "dependencies": [
-        "src/constants/infra.ts",
-        "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts",
-        "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts",
-        "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts",
-        "src/types.ts"
-      ],
-      "exports": [
-        "createInfraAdapter"
-      ]
-    },
-    {
       "path": "src/index.ts",
       "isEntrypoint": true,
       "dependencies": [],
       "exports": [
         "createBunSupabaseVaultSqlClient",
-        "createInfraAdapter",
         "createSupabaseVaultAdapter",
-        "infraAdapterDescriptor",
         "SUPABASE_VAULT_METADATA_TABLE",
         "SUPABASE_VAULT_MIGRATION_SQL",
         "SUPABASE_VAULT_SCHEMA",
@@ -292,44 +215,6 @@
       "structuredRows": []
     },
     {
-      "name": "createInfraAdapter",
-      "title": null,
-      "description": "Create the canonical Supabase Vault Infra service adapter.\n\nThe selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.\nInfra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL\nclient remains necessary only for explicitly confirmed destructive namespace deletion.",
-      "isReadme": true,
-      "see": [],
-      "security": [],
-      "kind": "function",
-      "modulePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "line": 19,
-        "column": 1
-      },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "SupabaseVaultAdapterOptions"
-      ],
-      "signatures": [
-        {
-          "label": "(options?: SupabaseVaultAdapterOptions) => InfraServiceAdapter",
-          "parameters": [
-            {
-              "name": "options",
-              "type": "SupabaseVaultAdapterOptions",
-              "required": false,
-              "description": null
-            }
-          ],
-          "returnType": "InfraServiceAdapter",
-          "returnDescription": null
-        }
-      ],
-      "members": [],
-      "structuredRows": []
-    },
-    {
       "name": "createSupabaseVaultAdapter",
       "title": null,
       "description": null,
@@ -364,28 +249,6 @@
           "returnDescription": null
         }
       ],
-      "members": [],
-      "structuredRows": []
-    },
-    {
-      "name": "infraAdapterDescriptor",
-      "title": null,
-      "description": null,
-      "isReadme": false,
-      "see": [],
-      "security": [],
-      "kind": "value",
-      "modulePath": "src/constants/infra.ts",
-      "sourceLocation": {
-        "filePath": "src/constants/infra.ts",
-        "line": 5,
-        "column": 14
-      },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [],
-      "signatures": [],
       "members": [],
       "structuredRows": []
     },
@@ -692,193 +555,6 @@
       }
     },
     {
-      "name": "destroySupabaseVaultAsync",
-      "description": "Delete only the confirmed project and environment namespace from the shared Vault schema.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 13,
-        "column": 1
-      }
-    },
-    {
-      "name": "isOwnedByContext",
-      "description": "Match only resources whose complete identity belongs to this adapter execution.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 52,
-        "column": 1
-      }
-    },
-    {
-      "name": "isConfirmed",
-      "description": "Verify exact project and environment confirmation before destructive work.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 61,
-        "column": 1
-      }
-    },
-    {
-      "name": "resourceKey",
-      "description": "Serialize the complete identity used for destructive authorization.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 71,
-        "column": 1
-      }
-    },
-    {
-      "name": "unconfirmed",
-      "description": "Reject an unconfirmed destructive request.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 76,
-        "column": 1
-      }
-    },
-    {
-      "name": "destroyFailure",
-      "description": "Translate destructive SQL failures without exposing query data.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "line": 90,
-        "column": 1
-      }
-    },
-    {
-      "name": "getSupabaseVaultStatusAsync",
-      "description": "Report the persisted Vault ownership state without requiring host access to managed PostgreSQL.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts",
-        "line": 10,
-        "column": 1
-      }
-    },
-    {
-      "name": "inspectSupabaseVaultAsync",
-      "description": "Inspect the portable Vault lifecycle state without requiring the managed database to exist.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "line": 15,
-        "column": 1
-      }
-    },
-    {
-      "name": "createOwner",
-      "description": "Create stable ownership for one persistent project and environment secret namespace.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "line": 38,
-        "column": 1
-      }
-    },
-    {
-      "name": "hasSameIdentity",
-      "description": "Compare the complete persisted ownership identity without reading provider state.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "line": 61,
-        "column": 1
-      }
-    },
-    {
-      "name": "invalidSelection",
-      "description": "Reject lifecycle calls when the canonical SecretStore provider is not selected.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "line": 74,
-        "column": 1
-      }
-    },
-    {
-      "name": "invalidDatabase",
-      "description": "Reject Vault lifecycle composition without the Supabase database capability it extends.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "line": 88,
-        "column": 1
-      }
-    },
-    {
-      "name": "planSupabaseVaultAsync",
-      "description": "Plan the portable Vault ownership lifecycle without requiring live database access.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts",
-        "line": 10,
-        "column": 1
-      }
-    },
-    {
-      "name": "reconcileSupabaseVaultAsync",
-      "description": "Record Vault ownership after the selected Supabase database lifecycle applied its migration.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts",
-        "line": 10,
-        "column": 1
-      }
-    },
-    {
-      "name": "createInfraAdapter",
-      "description": "Create the canonical Supabase Vault Infra service adapter.\n\nThe selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.\nInfra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL\nclient remains necessary only for explicitly confirmed destructive namespace deletion.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "line": 19,
-        "column": 1
-      }
-    },
-    {
-      "name": "createUnavailableSqlClient",
-      "description": "Fail closed when destructive namespace deletion is requested without trusted SQL access.",
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "line": 37,
-        "column": 1
-      }
-    },
-    {
-      "name": "unavailable",
-      "description": null,
-      "see": [],
-      "security": [],
-      "sourceLocation": {
-        "filePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "line": 38,
-        "column": 9
-      }
-    },
-    {
       "name": "selectInternalVaultMetadata",
       "description": null,
       "see": [],
@@ -1132,14 +808,6 @@
     },
     {
       "kind": "export",
-      "name": "createInfraAdapter",
-      "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-      "symbolName": "createInfraAdapter",
-      "description": "Create the canonical Supabase Vault Infra service adapter.\n\nThe selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.\nInfra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL\nclient remains necessary only for explicitly confirmed destructive namespace deletion.",
-      "isReadme": true
-    },
-    {
-      "kind": "export",
       "name": "createSupabaseVaultAdapter",
       "sourcePath": "src/adapter.ts",
       "symbolName": "createSupabaseVaultAdapter",
@@ -1171,17 +839,7 @@
       },
       {
         "fromPath": "src/index.ts",
-        "toPath": "src/constants/infra.ts",
-        "sourcePath": "src/index.ts"
-      },
-      {
-        "fromPath": "src/index.ts",
         "toPath": "src/createBunSupabaseVaultSqlClient.ts",
-        "sourcePath": "src/index.ts"
-      },
-      {
-        "fromPath": "src/index.ts",
-        "toPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
         "sourcePath": "src/index.ts"
       },
       {
@@ -1213,66 +871,6 @@
         "fromPath": "src/vaultOperations.ts",
         "toPath": "src/vaultMetadata.ts",
         "sourcePath": "src/vaultOperations.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "toPath": "src/migrations.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "toPath": "src/types.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "toPath": "src/migrations.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/constants/infra.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/types.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromPath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-        "toPath": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
       }
     ],
     "calls": [
@@ -1635,126 +1233,6 @@
         "toSymbol": "validateSecretPayload",
         "callExpression": "validateSecretPayload",
         "sourcePath": "src/vaultOperations.ts"
-      },
-      {
-        "fromSymbol": "destroySupabaseVaultAsync",
-        "toSymbol": "isConfirmed",
-        "callExpression": "isConfirmed",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "destroySupabaseVaultAsync",
-        "toSymbol": "unconfirmed",
-        "callExpression": "unconfirmed",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "destroySupabaseVaultAsync",
-        "toSymbol": "isOwnedByContext",
-        "callExpression": "isOwnedByContext",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "toSymbol": "resourceKey",
-        "callExpression": "resourceKey",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "destroySupabaseVaultAsync",
-        "toSymbol": "transaction",
-        "callExpression": "client.transaction",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts",
-        "toSymbol": "query",
-        "callExpression": "executor.query",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "destroySupabaseVaultAsync",
-        "toSymbol": "destroyFailure",
-        "callExpression": "destroyFailure",
-        "sourcePath": "src/features/secret-store-infrastructure/application/destroySupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "getSupabaseVaultStatusAsync",
-        "toSymbol": "inspectSupabaseVaultAsync",
-        "callExpression": "inspectSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/application/getSupabaseVaultStatusAsync.ts"
-      },
-      {
-        "fromSymbol": "inspectSupabaseVaultAsync",
-        "toSymbol": "invalidSelection",
-        "callExpression": "invalidSelection",
-        "sourcePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "inspectSupabaseVaultAsync",
-        "toSymbol": "invalidDatabase",
-        "callExpression": "invalidDatabase",
-        "sourcePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "inspectSupabaseVaultAsync",
-        "toSymbol": "createOwner",
-        "callExpression": "createOwner",
-        "sourcePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts",
-        "toSymbol": "hasSameIdentity",
-        "callExpression": "hasSameIdentity",
-        "sourcePath": "src/features/secret-store-infrastructure/application/inspectSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "planSupabaseVaultAsync",
-        "toSymbol": "inspectSupabaseVaultAsync",
-        "callExpression": "inspectSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/application/planSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "reconcileSupabaseVaultAsync",
-        "toSymbol": "inspectSupabaseVaultAsync",
-        "callExpression": "inspectSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/application/reconcileSupabaseVaultAsync.ts"
-      },
-      {
-        "fromSymbol": "createInfraAdapter",
-        "toSymbol": "createUnavailableSqlClient",
-        "callExpression": "createUnavailableSqlClient",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "validateAsync",
-        "toSymbol": "planSupabaseVaultAsync",
-        "callExpression": "planSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "planAsync",
-        "toSymbol": "planSupabaseVaultAsync",
-        "callExpression": "planSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "reconcileAsync",
-        "toSymbol": "reconcileSupabaseVaultAsync",
-        "callExpression": "reconcileSupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "statusAsync",
-        "toSymbol": "getSupabaseVaultStatusAsync",
-        "callExpression": "getSupabaseVaultStatusAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "destroyAsync",
-        "toSymbol": "destroySupabaseVaultAsync",
-        "callExpression": "destroySupabaseVaultAsync",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
       }
     ],
     "typeReferences": [
@@ -1772,16 +1250,6 @@
         "fromSymbol": "createBunSupabaseVaultSqlClient",
         "toType": "SupabaseVaultSqlClient",
         "sourcePath": "src/createBunSupabaseVaultSqlClient.ts"
-      },
-      {
-        "fromSymbol": "createInfraAdapter",
-        "toType": "InfraServiceAdapter",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
-      },
-      {
-        "fromSymbol": "createInfraAdapter",
-        "toType": "SupabaseVaultAdapterOptions",
-        "sourcePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts"
       },
       {
         "fromSymbol": "SupabaseVaultAdapterOptions",

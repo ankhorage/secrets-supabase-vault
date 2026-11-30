@@ -38,44 +38,6 @@
     "structuredRows": []
   },
   {
-    "name": "createInfraAdapter",
-    "title": null,
-    "description": "Create the canonical Supabase Vault Infra service adapter.\n\nThe selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.\nInfra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL\nclient remains necessary only for explicitly confirmed destructive namespace deletion.",
-    "isReadme": true,
-    "see": [],
-    "security": [],
-    "kind": "function",
-    "modulePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-    "sourceLocation": {
-      "filePath": "src/features/secret-store-infrastructure/composition/createInfraAdapter.ts",
-      "line": 19,
-      "column": 1
-    },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "SupabaseVaultAdapterOptions"
-    ],
-    "signatures": [
-      {
-        "label": "(options?: SupabaseVaultAdapterOptions) => InfraServiceAdapter",
-        "parameters": [
-          {
-            "name": "options",
-            "type": "SupabaseVaultAdapterOptions",
-            "required": false,
-            "description": null
-          }
-        ],
-        "returnType": "InfraServiceAdapter",
-        "returnDescription": null
-      }
-    ],
-    "members": [],
-    "structuredRows": []
-  },
-  {
     "name": "createSupabaseVaultAdapter",
     "title": null,
     "description": null,
@@ -110,28 +72,6 @@
         "returnDescription": null
       }
     ],
-    "members": [],
-    "structuredRows": []
-  },
-  {
-    "name": "infraAdapterDescriptor",
-    "title": null,
-    "description": null,
-    "isReadme": false,
-    "see": [],
-    "security": [],
-    "kind": "value",
-    "modulePath": "src/constants/infra.ts",
-    "sourceLocation": {
-      "filePath": "src/constants/infra.ts",
-      "line": 5,
-      "column": 14
-    },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [],
-    "signatures": [],
     "members": [],
     "structuredRows": []
   },

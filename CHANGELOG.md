@@ -1,5 +1,11 @@
 # @ankhorage/supabase-vault
 
+## 2.0.0
+
+### Major Changes
+
+- 36ff404: Remove the transferred `infraAdapterDescriptor` and `createInfraAdapter` public APIs. Supabase Vault infrastructure lifecycle support now belongs to `@ankhorage/infra-supabase-vault`.
+
 ## 1.1.2
 
 ### Patch Changes

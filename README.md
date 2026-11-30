@@ -3,43 +3,19 @@
 
 # SUPABASE-VAULT
 
-![license: MIT](././docs/badges/license.svg) ![npm: v1.1.2](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
+![license: MIT](././docs/badges/license.svg) ![npm: v2.0.0](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
 
-Implements server-side secret storage and infrastructure lifecycle integration for Supabase Vault.
+Implements server-side secret storage for Supabase Vault.
 
-Allow consumers to use Supabase Vault through portable secret-store and infrastructure boundaries without coupling their core logic to Supabase SQL operations.
+Allow consumers to use Supabase Vault through the portable secret-store boundary without coupling their core logic to Supabase SQL operations.
 
 ## Documentation
 
 Open `./docs/index.html` locally in your browser to browse the complete documentation.
 
-## Public API
-
-### Utilities
-
-<details>
-<summary>createInfraAdapter</summary>
-
-```ts
-createInfraAdapter(options?: SupabaseVaultAdapterOptions) => InfraServiceAdapter
-```
-
-Create the canonical Supabase Vault Infra service adapter.
-
-The selected Supabase database lifecycle owns schema bootstrap from the public Vault migration.
-Infra discovery, planning and `up` therefore require no host PostgreSQL connection. A trusted SQL
-client remains necessary only for explicitly confirmed destructive namespace deletion.
-
-Module: `src/features/secret-store-infrastructure/composition/createInfraAdapter.ts`
-Source: `src/features/secret-store-infrastructure/composition/createInfraAdapter.ts:19:1`
-Related symbols: `SupabaseVaultAdapterOptions`
-
-</details>
-
 ## Contributors
 
-<!-- readme: contributors -start -->
-<!-- readme: contributors -end -->
+<a href="https://github.com/artiphishle"><img src="https://avatars.githubusercontent.com/u/137318798?s=64" width="40" height="40" alt="artiphishle" /></a>
 
 ## Donation
 
