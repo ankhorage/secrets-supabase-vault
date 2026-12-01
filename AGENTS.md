@@ -8,14 +8,13 @@ Package: `@ankhorage/secrets-supabase-vault`
 
 Title: Ankhorage Secrets Supabase Vault
 
-Implements server-side secret storage and infrastructure lifecycle integration for Supabase Vault.
+Implements server-side secret storage for Supabase Vault.
 
-Purpose: Allow consumers to use Supabase Vault through portable secret-store and infrastructure boundaries without coupling their core logic to Supabase SQL operations.
+Purpose: Allow consumers to use Supabase Vault through the portable secret-store boundary without coupling their core logic to Supabase SQL operations.
 
 Audience:
 
 - Server applications that select Supabase Vault as their secret-store provider.
-- Infrastructure compositions provisioning the Supabase Vault lifecycle.
 
 ## Scope and boundaries
 
@@ -23,19 +22,18 @@ Responsibilities:
 
 - Store, retrieve, list, and delete secret payloads through the canonical secret-store port.
 - Expose migration material and metadata required to prepare Supabase Vault.
-- Plan, reconcile, inspect, and destroy Vault infrastructure through the canonical Infra service adapter.
 
 Boundaries:
 
 - Does not own application authorization, secret naming policy, or credential distribution.
 - Does not provide a browser-side secret API.
-- Does not own the portable secret or infrastructure contracts it implements.
+- Does not provision or manage Supabase Vault infrastructure.
 
-Architecture role: Provider adapter translating portable secret-store and Infra service boundaries to Supabase Vault operations.
+Architecture role: Provider adapter translating the portable secret-store boundary to Supabase Vault operations.
 
 Architectural invariants:
 
-- Supabase-specific SQL and lifecycle behavior remains at adapter boundaries.
+- Supabase-specific SQL behavior remains at the adapter boundary.
 - Secret payloads are handled only by trusted server-side callers.
 - Portable consumers depend on published ports rather than this repository's internal types.
 
