@@ -44,25 +44,27 @@
     },
     "./package.json": "./package.json"
   },
+  "packageManager": "bun@1.4.5",
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
     "build": "rm -rf dist tsconfig.tsbuildinfo && bun x tsc -p tsconfig.json",
-    "typecheck": "bun x tsc --noEmit -p tsconfig.json",
     "check-types": "bun run typecheck",
-    "test": "bun test src",
-    "lint": "ankhorage-eslint . --max-warnings=0",
-    "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
-    "format": "ankhorage-prettier --write .",
-    "format:check": "ankhorage-prettier --check .",
+    "devtools:changeset:create": "ankh devtools changeset create",
+    "devtools:changeset:status": "ankh devtools changeset status",
+    "devtools:changeset:version": "ankh devtools changeset version",
+    "devtools:fallow:check": "ankh devtools fallow check",
+    "devtools:format:apply": "ankh devtools format apply",
+    "devtools:format:check": "ankh devtools format check",
+    "devtools:knip:check": "ankh devtools knip check",
+    "devtools:lint:apply": "ankh devtools lint apply",
+    "devtools:lint:check": "ankh devtools lint check",
     "docs": "paradox",
-    "changeset": "ankhorage-changeset",
-    "changeset:status": "ankhorage-changeset status --since=origin/main",
-    "version-packages": "ankhorage-changeset version",
+    "knip:test": "bun run knip:check",
     "prepack": "bun run build",
-    "knip:check": "ankhorage-knip",
-    "knip:test": "bun run knip:check"
+    "test": "bun test src",
+    "typecheck": "bun x tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
     "@ankhorage/secrets": "^0.3.2"
@@ -73,6 +75,5 @@
     "@types/bun": "^1.4.5",
     "@types/node": "^25.6.0",
     "typescript": "^5.9.3"
-  },
-  "packageManager": "bun@1.4.5"
+  }
 }

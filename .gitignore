@@ -6,3 +6,5 @@ coverage/
 !.env.example
 *.tsbuildinfo
 .DS_Store
+.eslintcache
+node_modules/.cache/prettier/.prettier-cache
